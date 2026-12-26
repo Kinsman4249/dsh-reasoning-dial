@@ -116,3 +116,8 @@
 
 - 首个公开版本：`reasoning_scan` / `reasoning_declare` / `reasoning_select` /
   `reasoning_probe`，把 `reasoningEfforts` 当成普通设置数据读写。
+
+## Local pinned copy
+
+- 2026-12-25: Created the Kinsman4249 pinned copy of npm package
+  `dsh-reasoning-dial@0.4.1`; baseline tag `upstream/0.4.1`. No local changes yet.
