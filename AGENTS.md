@@ -1,0 +1,32 @@
+# AGENTS.md
+
+dsh-reasoning-dial is a pinned copy of npm package dsh-reasoning-dial@0.4.1.
+Upstream source repo: https://github.com/Alice-Marx/dsh-reasoning-dial.
+Baseline tag: upstream/0.4.1.
+
+Commands:
+  pnpm install
+  pnpm test
+  node --test test/plugin.test.mjs
+
+Install into DSH:
+  dsh plugin --profile <profile> add ~/github/dsh-reasoning-dial
+  or plugin_manager install_bundle with the absolute repo path.
+
+Do not auto-update from npm. Refresh only when a DSH update causes an incompatibility:
+  scripts/refresh-npm.sh <new-version>
+  reapply patches/*.patch (none yet)
+  pnpm install
+  pnpm test
+  update compatibility fields
+  commit and tag the new baseline
+
+Supply chain:
+- Pin exact versions; keep pnpm-lock.yaml.
+- Review install/build scripts.
+- Never run an automatic latest update.
+
+Boundaries:
+- Keep AGENTS.md, UPSTREAM.md, patches/, scripts/ repo-owned.
+- Keep LICENSE and upstream attribution.
+- Local changes: none yet.

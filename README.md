@@ -177,3 +177,17 @@ declaration, `off: null` semantics, `xhigh/max` visibility, selection verificati
 ## License
 
 MIT
+
+## Local pinned copy
+
+This repo is the Kinsman4249 pinned copy of npm package
+`dsh-reasoning-dial@0.4.1`. The pristine package commit is tagged
+`upstream/0.4.1`.
+
+Install it as a local DSH bundle:
+
+```bash
+dsh plugin --profile <profile> add ~/github/dsh-reasoning-dial
+```
+
+Refresh only when a DSH update causes an incompatibility; see `UPSTREAM.md`.
