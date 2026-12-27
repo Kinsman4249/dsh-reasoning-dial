@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-27
+
+### Changed
+
+- Added a `## DSH compatibility` table to README.md mapping tested DSH versions to release/branch and verification notes.
+
 ## [0.6.0] - 2026-12-27
 
 ### Changed
