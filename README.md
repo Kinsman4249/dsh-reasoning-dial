@@ -2,7 +2,7 @@
 
 Give any custom API model a reasoning-level dial. See [Changelog](./CHANGELOG.md).
 
-Package name: `@Kinsman4249/dsh-reasoning-dial` (upstream package `dsh-reasoning-dial`).
+Package name: `@Kinsman4249/dsh-reasoning-dial` (upstream package `dsh-reasoning-dial`). Upstream source: [Alice-Marx/dsh-reasoning-dial](https://github.com/Alice-Marx/dsh-reasoning-dial); this repo is a pinned copy of npm package `dsh-reasoning-dial@0.4.1`.
 
 ## Changes in this fork
 
