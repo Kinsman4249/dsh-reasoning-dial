@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-27
+
+### Changed
+
+- Added a `## Pinning for cybersecurity` note to README.md explaining that upstream npm package dsh-reasoning-dial@0.4.1 is pinned for cybersecurity reasons, the automated tooling chain checks downloaded upstream code, and upstream behavior is unchanged.
+- Genericized README install directions with direct GitHub and local-clone options using `<profile>` and `<path-to-repo>` placeholders.
+
 ## [0.6.2] - 2026-12-27
 
 ### Changed
