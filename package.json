@@ -1,8 +1,8 @@
 {
-  "name": "dsh-reasoning-dial",
+  "name": "@Kinsman4249/dsh-reasoning-dial",
   "version": "0.4.1",
   "type": "module",
-  "description": "让任意自定义 API 模型都能声明并选择推理等级：直接编辑 llm-pi-ai 等自定义 provider 目录里每个模型的 reasoningEfforts，把官方那套 Off/Low/Medium/High/XHigh/Max 拨盘扩展到任何自定义 API 模型上。0.3.0 适配 dsh-settings 的 describe()/mutate() 宿主代际；0.3.1 起支持 dsh 0.2.2-rc.5（cordis 4.1）；0.4.0 合并核对 0.2.3-alpha.x 兼容。",
+  "description": "Give any custom API model a reasoning-level dial by declaring reasoningEfforts in custom provider catalogs such as llm-pi-ai, extending the official Off/Low/Medium/High/XHigh/Max dial to any custom API model. 0.3.0 adapts to dsh-settings' describe()/mutate() host generation; 0.3.1 supports dsh 0.2.2-rc.5 (cordis 4.1); 0.4.0 consolidates 0.2.3-alpha.x compatibility.",
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",
@@ -16,7 +16,8 @@
   "exports": {
     ".": "./.dsh-plugin/index.mjs",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
   },
   "dsh": {
     "bundle": {
@@ -27,7 +28,7 @@
     ".dsh-plugin/index.mjs",
     "cordis.patch.yml",
     "README.md",
-    "README.zh.md",
+    "icon.svg",
     "CHANGELOG.md",
     "test/plugin.test.mjs",
     "LICENSE"
@@ -47,10 +48,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Alice-Marx/dsh-reasoning-dial.git"
+    "url": "git+https://github.com/Kinsman4249/dsh-reasoning-dial.git"
   },
-  "homepage": "https://github.com/Alice-Marx/dsh-reasoning-dial#readme",
+  "homepage": "https://github.com/Kinsman4249/dsh-reasoning-dial#readme",
   "bugs": {
-    "url": "https://github.com/Alice-Marx/dsh-reasoning-dial/issues"
-  }
+    "url": "https://github.com/Kinsman4249/dsh-reasoning-dial/issues"
+  },
+  "icon": "./icon.svg"
 }

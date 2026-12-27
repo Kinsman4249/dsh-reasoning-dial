@@ -5,4 +5,4 @@
 # A profile-level patch can still disable the row by id.
 - insert:
     - id: reasoning-dial
-      name: dsh-reasoning-dial
+      name: '@Kinsman4249/dsh-reasoning-dial'

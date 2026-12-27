@@ -1,6 +1,6 @@
 # AGENTS.md
 
-dsh-reasoning-dial is a pinned copy of npm package dsh-reasoning-dial@0.4.1.
+dsh-reasoning-dial is a pinned copy of upstream npm package dsh-reasoning-dial@0.4.1; the local package name is `@Kinsman4249/dsh-reasoning-dial`.
 Upstream source repo: https://github.com/Alice-Marx/dsh-reasoning-dial.
 Baseline tag: upstream/0.4.1.
 

@@ -34,7 +34,7 @@
 ### Fixed
 
 - `reasoning_probe` 读取流式响应的结束原因时用了 `finishReason` 字段名，而宿主的
-  `finish` 事件字段是 `reason` —— 探测结果里 `finish` 永远显示 `unknown`。
+  `finish` 事件字段是 `reason` -- 探测结果里 `finish` 永远显示 `unknown`。
   新宿主的 `reason` 是 `{kind, failure?}` 对象：现在取 `kind` 写入结果，
   `error`/`aborted` 计为该档请求失败（不再被当成成功参与两档对比），
   旧字符串字段继续兜底。
@@ -42,7 +42,7 @@
 ### Changed
 
 - `peerDependencies`：`cordis` 放宽为 `~4.0.4 || ~4.1.0`。刻意不声明
-  `@deepseek-ai/dsh-*` peer——rc.5 的 `evaluatePluginCompatibility` 会拿每个
+  `@deepseek-ai/dsh-*` peer--rc.5 的 `evaluatePluginCompatibility` 会拿每个
   `dsh-*` peer 范围和运行时版本比对，一旦列表漏掉某个版本（如 0.1.7-rc.2、
   0.2.2-rc.4）宿主就会直接拒绝安装；不声明则恒通过，和 0.3.0 行为一致。
   插件本就靠 feature-detect 适配两代宿主并优雅降级，不靠版本门。
@@ -75,7 +75,7 @@
 - **`off` 档语义**：默认写 `off: null`（宿主读作「支持，且不发送任何字段」），
   不再写 `off: "off"`（那会让线上真的收到 `reasoning_effort: "off"`）。
 - **`dialEfforts` 计算**：按宿主 `resolveModelReasoning` + pi-ai
-  `getSupportedThinkingLevels` 的实际规则推导——未写出的档位会被钉成 `null`（不可选），
+  `getSupportedThinkingLevels` 的实际规则推导--未写出的档位会被钉成 `null`（不可选），
   只有 `off: null` 例外，`xhigh`/`max` 必须显式写出才出现。
 - **patch 缓存**：写入后立刻失效，避免下一次 scan 读到旧 YAML。
 

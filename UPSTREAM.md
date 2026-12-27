@@ -1,6 +1,6 @@
 # Upstream
 
-- Package: `dsh-reasoning-dial`
+- Package: `dsh-reasoning-dial` (upstream); local package: `@Kinsman4249/dsh-reasoning-dial`
 - Pinned version: `0.4.1`
 - Upstream source: https://github.com/Alice-Marx/dsh-reasoning-dial
 - Baseline tag: `upstream/0.4.1`
