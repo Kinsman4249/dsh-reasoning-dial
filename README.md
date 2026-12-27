@@ -62,11 +62,17 @@ This plugin treats the dial as ordinary settings data instead of a built-in capa
 
 ## Install
 
-**UI**: Settings -> Plugins -> Add plugin, pick this directory.
+### Direct from GitHub (no clone needed)
 
-**CLI**:
+- **UI**: Settings -> Plugins -> Add plugin -> Git repository, paste `https://github.com/Kinsman4249/dsh-reasoning-dial.git`.
+- **CLI**: `dsh plugin --profile <profile> add git+https://github.com/Kinsman4249/dsh-reasoning-dial.git`.
 
-    dsh plugin add <path-to-this-directory>
+### From a local clone
+
+```bash
+git clone https://github.com/Kinsman4249/dsh-reasoning-dial.git <path-to-repo>
+dsh plugin --profile <profile> add <path-to-repo>
+```
 
 **Manual**: copy or link it into `<profile>/node_modules/`, add `"@Kinsman4249/dsh-reasoning-dial"` to `dsh.profile.bundles` and to `dependencies`.
 
@@ -156,8 +162,6 @@ This repo is the Kinsman4249 pinned copy of npm package `dsh-reasoning-dial@0.4.
 
 Install it as a local DSH bundle:
 
-```bash
-dsh plugin --profile <profile> add ~/github/dsh-reasoning-dial
-```
+Use the direct GitHub or local-clone commands in Install above.
 
 Refresh only when a DSH update causes an incompatibility; see `UPSTREAM.md`.
