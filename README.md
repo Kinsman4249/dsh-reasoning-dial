@@ -12,6 +12,16 @@ Package name: `@Kinsman4249/dsh-reasoning-dial` (upstream package `dsh-reasoning
 - Pinned-copy docs and refresh script added; upstream behavior stays at 0.4.1.
 - Release history and tags are in [CHANGELOG.md](CHANGELOG.md).
 
+## DSH compatibility
+
+Tested DeepSeek Harness versions and the release/branch to use for each:
+
+| DSH version | Release/branch to use | Verification notes |
+|---|---|---|
+| `0.4.0-rc.1` | `main`, release `v0.6.0` (package `0.4.1`) | Installed in desktop profile; `reasoning_scan` verified model efforts |
+| `0.2.3-alpha.x` | `main` (package `0.4.1`) | Host generation verified: `describe()`/`mutate()`, `resolveModelInfo()`, `reasoningEfforts` rules |
+| `0.2.2-rc.5` | `main` (package `0.4.1`) | Verified compatible host generation (0.3.1 adaptation) |
+
 ## The problem
 
 DeepSeek Harness ships an Off / Low / Medium / High / XHigh / Max reasoning dial, but it only shows up for models whose catalog entry declares `reasoningEfforts`. Built-in routes (DeepSeek and the `opencode-go` catalog) declare it. A custom API provider you add yourself - StepFun `step-3.x` / `step-5`, a reseller key, or any OpenAI-compatible gateway - usually doesn't, so:
