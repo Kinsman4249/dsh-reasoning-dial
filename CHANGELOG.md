@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-27
+
+### Changed
+
+- Added upstream attribution link to README.md naming Alice-Marx/dsh-reasoning-dial and npm package dsh-reasoning-dial@0.4.1.
+
 ## [0.6.1] - 2026-12-27
 
 ### Changed
