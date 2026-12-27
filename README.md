@@ -12,6 +12,10 @@ Package name: `@Kinsman4249/dsh-reasoning-dial` (upstream package `dsh-reasoning
 - Pinned-copy docs and refresh script added; upstream behavior stays at 0.4.1.
 - Release history and tags are in [CHANGELOG.md](CHANGELOG.md).
 
+## Pinning for cybersecurity
+
+This repo pins upstream npm package `dsh-reasoning-dial@0.4.1` for cybersecurity reasons. The automated tooling chain checks downloaded upstream code to prevent upstream attacks, and the local repo keeps the reviewed version fixed. Upstream behavior is unchanged.
+
 ## DSH compatibility
 
 Tested DeepSeek Harness versions and the release/branch to use for each:
