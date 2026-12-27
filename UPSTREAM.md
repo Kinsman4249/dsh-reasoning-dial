@@ -8,7 +8,7 @@
 - npm shasum: `6b2b13a2f61a8213f65536e908857c1fed425081`
 - npm integrity:
   `sha512-Tmt9ixyFvDI4y[...]+UydlDxgs3pcg==`
-- Local changes: none yet.
+- Local changes: package renamed to `@Kinsman4249/dsh-reasoning-dial`, README rewritten in English (README.zh.md removed), icon.svg added, and pinned-copy docs plus refresh script added.
 
 Refresh only when a DSH update causes an incompatibility:
 

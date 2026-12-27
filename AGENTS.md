@@ -32,4 +32,4 @@ Supply chain:
 Boundaries:
 - Keep AGENTS.md, UPSTREAM.md, patches/, scripts/ repo-owned.
 - Keep LICENSE and upstream attribution.
-- Local changes: none yet.
+- Local changes: package renamed to `@Kinsman4249/dsh-reasoning-dial`, README rewritten in English (README.zh.md removed), icon.svg added, and pinned-copy docs plus refresh script added.

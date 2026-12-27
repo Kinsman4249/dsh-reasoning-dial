@@ -2,6 +2,19 @@
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-27
+
+### Changed
+
+- Renamed the package to `@Kinsman4249/dsh-reasoning-dial`; updated the bundle row, package metadata, and README install instructions.
+- Rewrote README.md in English-only direct voice and removed README.zh.md.
+- Normalized changelog em dashes to ASCII hyphens.
+- Added an `## [Unreleased]` heading to CHANGELOG.md so the release notes can be integrated.
+
+### Added
+
+- Added icon.svg and wired icon metadata and exports.
+
 ## 0.4.1
 
 ### Fixed
