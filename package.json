@@ -54,5 +54,6 @@
   "bugs": {
     "url": "https://github.com/Kinsman4249/dsh-reasoning-dial/issues"
   },
-  "icon": "./icon.svg"
+  "icon": "./icon.svg",
+  "author": "Kinsman4249"
 }
