@@ -22,9 +22,8 @@ Tested DeepSeek Harness versions and the release/branch to use for each:
 
 | DSH version | Release/branch to use | Verification notes |
 |---|---|---|
-| `0.4.0-rc.1` | `main`, release `v0.6.0` (package `0.4.1`) | Installed in desktop profile; `reasoning_scan` verified model efforts |
-| `0.2.3-alpha.x` | `main` (package `0.4.1`) | Host generation verified: `describe()`/`mutate()`, `resolveModelInfo()`, `reasoningEfforts` rules |
-| `0.2.2-rc.5` | `main` (package `0.4.1`) | Verified compatible host generation (0.3.1 adaptation) |
+| `0.4.0-rc.1` | `main`, release `v0.6.0` (package `0.4.1`) | macOS desktop: installed in desktop profile; `reasoning_scan` verified model efforts; 15 tests pass |
+| `0.3.0-rc.5` | `main` (package `0.4.1`) | macOS desktop and Linux web: `reasoning_scan` verified model efforts; Linux web 15 tests pass |
 
 ## The problem
 
@@ -42,7 +41,7 @@ This plugin treats the dial as ordinary settings data instead of a built-in capa
 
 ## What 0.3.0 fixes
 
-0.3.1 was verified compatible with the **dsh 0.2.2-rc.5** host. No `dsh-*` peers are declared, so rc.5's version gate has nothing to reject. It also fixes `reasoning_probe` reading the finish event's `reason` field.
+Upstream 0.3.1 was verified compatible with the **dsh 0.2.2-rc.5** host. No `dsh-*` peers are declared, so rc.5's version gate has nothing to reject. It also fixes `reasoning_probe` reading the finish event's `reason` field. This is an upstream claim; personal fork testing is listed in DSH compatibility above.
 
 0.2.x couldn't write at all on a current host. `dsh-settings` changed its service generation: it no longer exposes `get()/read()`, and instead publishes `describe() -> [{ ns, revision, value, user, base, applies }]` with `mutate()/update()/replace()` for writes. 0.2.x probed `get || read` to decide whether the service existed, concluded "no settings service", and every `reasoning_declare` call failed. A third-party Step key never got `reasoningEfforts` and never got a dial.
 
@@ -58,7 +57,7 @@ This plugin treats the dial as ordinary settings data instead of a built-in capa
 
 ## What 0.4.0 adds
 
-0.4.0 consolidates 0.3.1's rc.5 adaptation and also verifies the **0.2.3-alpha.x** host generation: `describe()`/`mutate()`, `resolveModelInfo()`, the `reasoningEfforts` rules, and `tools.register(ToolDefinition)` are all unchanged there. No behavioral changes. The dependency surface stays as 0.3.1 decided: no `dsh-*` peers, so the host's version gate has nothing to reject, and schemastery is a real `dependencies` entry.
+Upstream 0.4.0 consolidates 0.3.1's rc.5 adaptation and also verifies the **0.2.3-alpha.x** host generation: `describe()`/`mutate()`, `resolveModelInfo()`, the `reasoningEfforts` rules, and `tools.register(ToolDefinition)` are all unchanged there. No behavioral changes. The dependency surface stays as 0.3.1 decided: no `dsh-*` peers, so the host's version gate has nothing to reject, and schemastery is a real `dependencies` entry. Those are upstream verification claims; personal fork testing is listed in DSH compatibility above.
 
 ## Install
 
