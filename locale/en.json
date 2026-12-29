@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reasoning Dial",
+    "description": "Give any custom API model a reasoning-level dial by declaring reasoningEfforts in custom provider catalogs such as llm-pi-ai, extending the official Off/Low/Medium/High/XHigh/Max dial to any custom API model."
+  }
+}

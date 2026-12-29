@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reasoning Dial",
+    "description": "通过在 llm-pi-ai 等自定义 provider 目录中声明 reasoningEfforts，为任意自定义 API 模型提供推理等级拨盘，把官方的 Off/Low/Medium/High/XHigh/Max 拨盘扩展到任意自定义 API 模型。"
+  }
+}

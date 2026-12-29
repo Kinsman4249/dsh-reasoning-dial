@@ -17,6 +17,7 @@
     ".": "./.dsh-plugin/index.mjs",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "dsh": {
@@ -26,6 +27,7 @@
   },
   "files": [
     ".dsh-plugin/index.mjs",
+    "locale/*.json",
     "cordis.patch.yml",
     "README.md",
     "icon.svg",
