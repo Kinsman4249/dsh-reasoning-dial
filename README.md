@@ -22,6 +22,7 @@ Tested DeepSeek Harness versions and the release/branch to use for each:
 
 | DSH version | Release/branch to use | Verification notes |
 |---|---|---|
+| `0.4.0-rc.2` | `main` (package `0.4.1`) | macOS desktop 2026-12-29: 15 tests pass; live `reasoning_scan` reports 8 models across 2 providers with declared levels; row active |
 | `0.4.0-rc.1` | `main`, release `v0.6.0` (package `0.4.1`) | macOS desktop: installed in desktop profile; `reasoning_scan` verified model efforts; 15 tests pass |
 | `0.3.0-rc.5` | `main` (package `0.4.1`) | macOS desktop and Linux web: `reasoning_scan` verified model efforts; Linux web 15 tests pass |
 
