@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-31
+
+### Changed
+
+- Local package version now tracks release tags (0.7.1 for v0.7.1); release workflow validates and stamps npm plugin versions.
+
 ## [0.7.1] - 2026-12-29
 
 ### Changed
