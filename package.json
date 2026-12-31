@@ -1,6 +1,6 @@
 {
   "name": "@Kinsman4249/dsh-reasoning-dial",
-  "version": "0.4.1",
+"version": "0.7.1",
   "type": "module",
   "description": "Give any custom API model a reasoning-level dial by declaring reasoningEfforts in custom provider catalogs such as llm-pi-ai, extending the official Off/Low/Medium/High/XHigh/Max dial to any custom API model. 0.3.0 adapts to dsh-settings' describe()/mutate() host generation; 0.3.1 supports dsh 0.2.2-rc.5 (cordis 4.1); 0.4.0 consolidates 0.2.3-alpha.x compatibility.",
   "keywords": [

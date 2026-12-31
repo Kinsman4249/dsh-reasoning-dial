@@ -14,7 +14,7 @@ Package name: `@Kinsman4249/dsh-reasoning-dial` (upstream package `dsh-reasoning
 
 ## Pinning for cybersecurity
 
-This repo pins upstream npm package `dsh-reasoning-dial@0.4.1` for cybersecurity reasons. The automated tooling chain checks downloaded upstream code to prevent upstream attacks, and the local repo keeps the reviewed version fixed. Upstream behavior is unchanged.
+This repo keeps upstream npm package `dsh-reasoning-dial@0.4.1` pinned (upstream package version `0.4.1`) for cybersecurity reasons. The automated tooling chain checks downloaded upstream code to prevent upstream attacks, and the local repo keeps the reviewed version fixed. Upstream behavior is unchanged.
 
 ## DSH compatibility
 
@@ -22,7 +22,7 @@ Tested DeepSeek Harness versions and the release/branch to use for each:
 
 | DSH version | Release/branch to use | Verification notes |
 |---|---|---|
-| `0.4.0-rc.2` | `main` (package `0.4.1`) | macOS desktop 2026-12-29: 15 tests pass; live `reasoning_scan` reports 8 models across 2 providers with declared levels; row active |
+| `0.4.0-rc.2` | `main`, release `v0.7.1` (package `0.7.1`) | macOS desktop 2026-12-29: 15 tests pass; live `reasoning_scan` reports 8 models across 2 providers with declared levels; row active |
 | `0.4.0-rc.1` | `main`, release `v0.6.0` (package `0.4.1`) | macOS desktop: installed in desktop profile; `reasoning_scan` verified model efforts; 15 tests pass |
 | `0.3.0-rc.5` | `main` (package `0.4.1`) | macOS desktop and Linux web: `reasoning_scan` verified model efforts; Linux web 15 tests pass |
 
